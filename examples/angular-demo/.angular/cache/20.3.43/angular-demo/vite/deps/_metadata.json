@@ -1,0 +1,40 @@
+{
+  "hash": "6bf50b24",
+  "configHash": "8f91bd5f",
+  "lockfileHash": "ddab30ca",
+  "browserHash": "2dfeb917",
+  "optimized": {
+    "@angular/core": {
+      "src": "../../../../../../node_modules/@angular/core/fesm2022/core.mjs",
+      "file": "@angular_core.js",
+      "fileHash": "7ba8565d",
+      "needsInterop": false
+    },
+    "@angular/platform-browser": {
+      "src": "../../../../../../node_modules/@angular/platform-browser/fesm2022/platform-browser.mjs",
+      "file": "@angular_platform-browser.js",
+      "fileHash": "94f47d5c",
+      "needsInterop": false
+    },
+    "glide-responsive-slider": {
+      "src": "../../../../../../../../dist/index.mjs",
+      "file": "glide-responsive-slider.js",
+      "fileHash": "8fab4750",
+      "needsInterop": false
+    },
+    "zone.js": {
+      "src": "../../../../../../node_modules/zone.js/fesm2015/zone.js",
+      "file": "zone__js.js",
+      "fileHash": "edde92e3",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-WUWAMH5D": {
+      "file": "chunk-WUWAMH5D.js"
+    },
+    "chunk-GOMI4DH3": {
+      "file": "chunk-GOMI4DH3.js"
+    }
+  }
+}
